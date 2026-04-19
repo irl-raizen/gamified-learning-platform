@@ -1,0 +1,4 @@
+export const GAME_CONSTANTS = {
+  POINTS_PER_LESSON: 10,
+  LEVEL_UP_THRESHOLD: 100
+};

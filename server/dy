@@ -1,0 +1,1 @@
+{"errors":[{"field":"name","message":"Name is required"},{"field":"email","message":"A valid email address is required"},{"field":"password","message":"Password must be at least 6 characters"},{"field":"password","message":"Password must contain at least one number"}]}
